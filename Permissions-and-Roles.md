@@ -24,7 +24,7 @@ Permissions
   * `todo` an entity can retract its signoff any time before saro has been issued, and it will also retract all other signoffs done after it. The system will require a remark for the retraction, and notifies all parties whose signoffs have been automatically retracted of the reason that the retractor specified in its remark.
   * Think of this as “ready” for TF2.
 
-6. ASSIGN_FUNDING
+**6. ASSIGN_FUNDING**
 
   * can assign a SARO to a particular request
 
