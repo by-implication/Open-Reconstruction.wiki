@@ -4,6 +4,7 @@
 * assigning an assessing agency must ++ a request's level to 1
 * an assessing agency must be able to edit requests assigned to it while it has not signed off
 * an assessing agency signing off must ++ a request's level to 2
+* the OCD must be able to edit requests while it has not signed off
 * the OCD must be able to sign off on requests in level 2
 * the OCD signing off must ++ a request's level to 3
 * the OP must be able to sign off on requests in level 3
