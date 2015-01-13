@@ -38,6 +38,6 @@ Permission | LGU | OCD | OP | DPWH | DBM | NGA
 CREATE_REQUESTS | X | | | X | X | X
 VALIDATE_REQUESTS | | | | X
 EDIT_REQUESTS | | X | | X
-IMPLEMENT_REQUESTS | | | | X | | X
+IMPLEMENT_REQUESTS | X | | | X | | X
 SIGNOFF | | X | X | X | X
 ASSIGN_FUNDING | | | | | X
